@@ -59,3 +59,5 @@ Designed and developed by Frederico Plácido.
 This project demonstrates practical experience in
 frontend development, application logic, UI/UX design,
 and cloud database integration.
+
+Oche Club deployment refresh - December 30, 2026
