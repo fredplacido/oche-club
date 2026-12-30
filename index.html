@@ -274,6 +274,21 @@ header[hidden],#auth-bar[hidden]{display:none!important}
 .profiles-page .statgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
 @media(min-width:760px){.profiles-page .statgrid{grid-template-columns:repeat(5,minmax(0,1fr))!important}}
 button:focus-visible{outline:3px solid #c18d55;outline-offset:3px}
+
+/* Oche Club: compact, viewport-conscious player profiles only. */
+.profiles-page{padding:8px 12px 12px!important;max-width:1050px;margin-inline:auto}
+.profiles-page>h1{font-size:clamp(23px,4.6vw,32px)!important;line-height:1.06!important;margin:1px 0 8px!important}
+.profiles-page .card{margin:0 0 9px!important;padding:12px 13px!important;border-radius:18px!important;box-shadow:0 6px 20px #3446580c!important}
+.profiles-page .card h2{font-size:clamp(17px,3.9vw,25px)!important;line-height:1.15!important;margin:0 0 9px!important;letter-spacing:-.5px}
+.profiles-page .statgrid{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:6px!important;margin:0 0 7px!important}
+.profiles-page .statgrid>.stat{grid-column:span 2;min-width:0!important;min-height:0!important;padding:7px 3px!important;border-radius:13px!important;font-size:clamp(9px,2.4vw,12px)!important;line-height:1.13!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:4px;overflow-wrap:anywhere}
+.profiles-page .statgrid>.stat:nth-child(-n+2){grid-column:span 3;padding:8px 4px!important}
+.profiles-page .statgrid>.stat strong{font-size:clamp(18px,5vw,25px)!important;line-height:1!important;margin:0!important;white-space:nowrap}
+.profiles-page .best-leg{display:flex!important;align-items:center;justify-content:space-between;gap:6px;min-width:0;margin:5px 0 0!important;padding:7px 10px!important;border-radius:12px!important;min-height:0!important}
+.profiles-page .best-leg span{font-size:clamp(9px,2.25vw,12px)!important;letter-spacing:.45px!important;line-height:1.2!important}
+.profiles-page .best-leg strong{font-size:clamp(15px,3.8vw,20px)!important;line-height:1!important;white-space:nowrap}
+@media(max-width:380px){.profiles-page{padding:6px 9px 10px!important}.profiles-page .card{padding:9px 10px!important;margin-bottom:7px!important}.profiles-page .card h2{margin-bottom:6px!important}.profiles-page .statgrid{gap:4px!important;margin-bottom:5px!important}.profiles-page .statgrid>.stat{padding:6px 2px!important}.profiles-page .best-leg{padding:6px 8px!important;margin-top:4px!important}}
+@media(max-height:740px){.profiles-page{padding-top:5px!important}.profiles-page>h1{font-size:24px!important;margin-bottom:5px!important}.profiles-page .card{padding:8px 10px!important;margin-bottom:6px!important}.profiles-page .card h2{font-size:18px!important;margin-bottom:5px!important}.profiles-page .statgrid>.stat{padding:5px 3px!important;gap:2px}.profiles-page .statgrid>.stat:nth-child(-n+2){padding:5px 3px!important}.profiles-page .best-leg{padding:5px 8px!important;margin-top:4px!important}}
 </style><header><b>◈ OCHE CLUB</b><nav><button onclick="page('home')" id="n-home">Overview</button><button onclick="page('setup')" id="n-setup">Play</button><button onclick="page('profiles')" id="n-profiles">Profiles</button><button onclick="page('history')" id="n-history">History</button></nav></header><div id="auth-bar" class="auth-bar" hidden style="display:none!important" aria-hidden="true"><span id="sync-indicator" class="sync-indicator">Shared scorebook</span><span id="signed-player"></span><button onclick="logout()">Log out</button></div><main id="app"><div class="wrap"><h1>Welcome to OCHE Club</h1><p>Loading your scorebook…</p><p id="startup-help">If this message stays visible, the file preview is blocking the app. Download the file and open it in Safari.</p></div></main><script>
 const SUPABASE_URL='https://usejqkfakwigcoplognd.supabase.co',SUPABASE_KEY='sb_publishable_9TGvRFx-kv_4oSC1PyHs8A_vqlgeCou';
 const EMPTY_SCOREBOOK=()=>({matches:[],adjustments:{},active:null,preferences:{},bobRecords:{Fred:{score:0,doubles:0},Cosme:{score:0,doubles:0}}});
